@@ -947,6 +947,54 @@ a:focus-visible {
   display: none;
 }
 
+.photos-art,
+.budget-art,
+.cockpit-art,
+.flashcards-art {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  background: #eef2f0;
+}
+
+.photo-frame {
+  position: absolute;
+  width: 42%;
+  aspect-ratio: 4 / 3;
+  border: 8px solid #ffffff;
+  background: linear-gradient(145deg, #2563eb 0 38%, #e3b32d 38% 61%, #0f766e 61%);
+  box-shadow: 0 10px 24px rgba(20, 30, 28, 0.18);
+}
+
+.photo-frame-one { top: 16%; left: 13%; transform: rotate(-4deg); }
+.photo-frame-two { right: 13%; bottom: 16%; transform: rotate(5deg); }
+.match-line { position: absolute; top: 49%; left: 39%; width: 22%; height: 3px; background: var(--ink); transform: rotate(-16deg); }
+.match-score { position: absolute; right: 7%; top: 8%; padding: 6px 8px; color: #ffffff; background: var(--ink); font: 700 11px/1 var(--mono); }
+
+.budget-art { display: grid; align-content: center; gap: 12px; padding: 14%; background: #f7f8f4; }
+.budget-row { display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 12px; padding: 14px; border-bottom: 1px solid #9aa39f; font: 700 12px/1 var(--mono); }
+.budget-row span { width: 10px; height: 10px; background: var(--yellow); }
+.budget-row:nth-child(2) span { background: var(--blue); }
+.budget-row:nth-child(3) span { background: var(--orange); }
+.budget-row b { color: #59625f; }
+
+.cockpit-art { display: grid; grid-template-columns: 30% 1fr; padding: 9%; color: #d8e1de; background: #151b1f; }
+.cockpit-sidebar { display: grid; align-content: start; gap: 13px; padding: 18px 14px; border: 1px solid #3e4a50; }
+.cockpit-sidebar span { height: 9px; background: #536168; }
+.cockpit-terminal { display: grid; align-content: start; gap: 14px; padding: 22px; border: 1px solid #3e4a50; border-left: 0; }
+.cockpit-terminal b { color: #e3b32d; font: 700 24px/1 var(--mono); }
+.cockpit-terminal span { height: 6px; background: #365c52; }
+.cockpit-terminal span:nth-of-type(2) { width: 73%; }
+.cockpit-terminal span:nth-of-type(3) { width: 42%; }
+.cockpit-status { position: absolute; right: 9%; bottom: 5%; color: #9fb7af; font: 700 10px/1 var(--mono); }
+
+.flashcards-art { background: #edf1f8; }
+.study-card { position: absolute; display: grid; place-items: center; width: 58%; aspect-ratio: 8 / 5; padding: 18px; border: 1px solid #9ca9bc; background: #ffffff; box-shadow: 0 12px 30px rgba(42, 57, 83, 0.14); text-align: center; }
+.study-card-back { top: 18%; left: 14%; color: #667085; transform: rotate(-6deg); }
+.study-card-front { right: 12%; bottom: 18%; color: #17223d; font-weight: 800; transform: rotate(4deg); }
+.study-progress { position: absolute; left: 12%; right: 12%; bottom: 8%; height: 5px; background: #cbd4e2; }
+.study-progress span { display: block; width: 64%; height: 100%; background: var(--blue); }
+
 @media (max-width: 900px) {
   .site-header {
     grid-template-columns: 1fr auto;
