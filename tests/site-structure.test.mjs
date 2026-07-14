@@ -22,7 +22,7 @@ test('page includes the portfolio landmarks and current resume link', async () =
   }
 });
 
-test('project source exposes six evidence-backed exhibits', async () => {
+test('project source exposes the evidence-backed exhibits', async () => {
   const source = await readFile(new URL('projects.js', root), 'utf8');
 
   for (const projectId of [
@@ -31,6 +31,10 @@ test('project source exposes six evidence-backed exhibits', async () => {
     'ai-search',
     'windmill-agent-platform',
     'avalanche-iot',
+    'google-photos-dedupe',
+    'everydollar-sorter',
+    'claude-cockpit',
+    'flashcards',
     'independent-tools'
   ]) {
     assert.ok(source.includes(`id: '${projectId}'`), `Missing ${projectId}`);

@@ -37,6 +37,43 @@
         </div>`;
     }
 
+    if (project.visual === 'photos') {
+      return `
+        <div class="project-art photos-art" aria-hidden="true">
+          <div class="photo-frame photo-frame-one"></div>
+          <div class="photo-frame photo-frame-two"></div>
+          <div class="match-line"></div>
+          <span class="match-score">dHash / 04</span>
+        </div>`;
+    }
+
+    if (project.visual === 'budget') {
+      return `
+        <div class="project-art budget-art" aria-hidden="true">
+          <div class="budget-row"><span></span><strong>GROCERIES</strong><b>92%</b></div>
+          <div class="budget-row"><span></span><strong>TRANSPORT</strong><b>87%</b></div>
+          <div class="budget-row"><span></span><strong>REVIEW</strong><b>04</b></div>
+        </div>`;
+    }
+
+    if (project.visual === 'cockpit') {
+      return `
+        <div class="project-art cockpit-art" aria-hidden="true">
+          <div class="cockpit-sidebar"><span></span><span></span><span></span></div>
+          <div class="cockpit-terminal"><b>&gt;_</b><span></span><span></span><span></span></div>
+          <div class="cockpit-status">3 ACTIVE / 1 IDLE</div>
+        </div>`;
+    }
+
+    if (project.visual === 'flashcards') {
+      return `
+        <div class="project-art flashcards-art" aria-hidden="true">
+          <div class="study-card study-card-back">PostgreSQL</div>
+          <div class="study-card study-card-front">What database backs the product?</div>
+          <div class="study-progress"><span></span></div>
+        </div>`;
+    }
+
     return `
       <div class="project-art control-art" aria-hidden="true">
         <div class="control-panel">
