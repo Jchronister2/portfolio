@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jonathan Chronister - Senior Software Engineer Resume</title>
+  <style>
+    :root { --ink: #111827; --muted: #374151; --accent: #1f5f50; --rule: #cbd5d1; --hairline: #e5e7eb; }
+    @page { size: letter; margin: 0.29in; }
+    * { box-sizing: border-box; }
+    body { color: var(--ink); font-family: Arial, Helvetica, sans-serif; font-size: 9.42pt; line-height: 1.31; margin: 0 auto; max-width: 7.62in; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 16.6pt; line-height: 1.03; }
+    h2 { border-bottom: 1.5px solid var(--accent); color: var(--accent); font-size: 9.3pt; letter-spacing: 0.04em; margin-top: 5.8px; padding-bottom: 1px; text-transform: uppercase; }
+    h3 { color: var(--ink); font-size: 9.4pt; margin-top: 3px; }
+    a { color: var(--ink); text-decoration: none; }
+    article { border-left: 2px solid var(--rule); margin-top: 3.5px; padding-left: 7px; }
+    section > article:first-of-type { margin-top: 3px; }
+    ul { margin: 1.4px 0 0 16px; padding: 0; }
+    li { margin: 3.6px 0; }
+    li::marker { color: var(--accent); font-weight: 700; }
+    strong { color: var(--ink); font-weight: 700; }
+    .header { border-bottom: 2px solid var(--accent); padding-bottom: 2.5px; }
+    .headline { font-size: 9.35pt; font-weight: 700; margin-top: 1.5px; }
+    .contact { color: var(--muted); font-size: 7.8pt; margin-top: 1px; }
+    .summary { margin-top: 2px; }
+    .skills p { margin-top: 1.5px; }
+    .skills strong { color: var(--accent); }
+    .job-head { align-items: baseline; border-bottom: 1px solid var(--hairline); display: flex; gap: 12px; justify-content: space-between; padding-bottom: 1px; }
+    .job-title { color: var(--muted); font-weight: 400; }
+    .dates { color: var(--accent); font-weight: 700; white-space: nowrap; }
+    .context { color: var(--muted); font-size: 7.95pt; font-style: italic; margin-top: 1.7px; }
+    .education { border-bottom: 1px solid var(--hairline); margin-top: 5.6px; padding-bottom: 7px; }
+    .education h2 { margin-top: 0; }
+    .education p { font-size: 8.05pt; margin-top: 1.5px; }
+    @media print { body { max-width: none; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Jonathan Chronister</h1>
+    <p class="headline">Senior Software Engineer and Technical Founder | Product Platforms, AI, Industrial Systems</p>
+    <p class="contact">Anchorage, AK | 907-717-7046 | JonnyChronister@gmail.com | linkedin.com/in/jonathan-chronister | github.com/JonKarta</p>
+  </header>
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">Technical co-founder and senior software engineer <strong>building production software since 2017</strong>. Led a <strong>4-6 person engineering team at peak</strong> while staying hands-on across TypeScript, Angular, React, Node.js/Express, Python, PostgreSQL, AWS, AI Search, a self-hosted Windmill agent platform, industrial IoT, spatial systems, and customer delivery.</p>
+  </section>
+  <section class="skills">
+    <h2>Technical Skills</h2>
+    <p><strong>Product and backend:</strong> TypeScript, JavaScript, Node.js/Express, Python 3.11, REST APIs, Angular, React, PostgreSQL, SQL, Auth0/OIDC, data modeling</p>
+    <p><strong>AI and retrieval:</strong> OpenAI API integration, embeddings, PostgreSQL/pgvector, semantic retrieval, document processing, structured workflow design</p>
+    <p><strong>Agent platforms:</strong> self-hosted Windmill, Postgres task state, source-triggered intake, durable workers, idempotent dedupe, bounded queues, recovery, run visibility, human approval</p>
+    <p><strong>Cloud and delivery:</strong> AWS (ALB, Elastic Beanstalk/EC2, Aurora/RDS, S3, Lambda, Batch), Docker, CodeBuild, GitHub Actions, Playwright E2E, CI/CD</p>
+    <p><strong>Industrial and spatial:</strong> WIV remote-sensor reporting, OEE/production intelligence, microcontroller-based IoT controls, Three.js, Mapbox GL, point clouds, GIS</p>
+  </section>
+  <section>
+    <h2>Professional Experience</h2>
+    <article>
+      <div class="job-head"><h3>Kartorium <span class="job-title">- CTO &amp; Co-Founder</span></h3><p class="dates">Sept 2020 - Present</p></div>
+      <p class="context">Techstars 2025 industrial SaaS company with $1.5M+ in reported company revenue from 2022-2025, building production intelligence/OEE, industrial IoT sensor-data reporting, 3D visual operations, AI Search, and customer workflows.</p>
+      <ul>
+        <li>Led a 4-6 person engineering team at peak, set technical direction, and mentored 20+ interns and junior engineers; reviewed 660+ merged PRs from other engineers covering 5,900+ commits.</li>
+        <li>Reduced project load time 94%, from 25.87 seconds to 1.51 seconds on a 1,632-feature benchmark, through PostgreSQL indexing, query work, and payload optimization.</li>
+        <li>Built and operated a distributed AWS production platform for 4+ years across ALB, Elastic Beanstalk/EC2, Aurora/RDS, S3, Lambda, Batch, and CodeBuild; its load balancer handled 22.8M requests and 390 GB over 90 days.</li>
+        <li>Led AI Search from roadmap to production in October 2025, building Python 3.11 Batch/Lambda workers for document extraction, summaries, embeddings, pgvector ingestion, and semantic retrieval.</li>
+        <li>Built a self-hosted Windmill agent platform for Kartorium engineering workflows with Postgres task state, durable workers, source-triggered intake, idempotent dedupe, bounded queues, recovery, run visibility, and human approval.</li>
+        <li>Owned end-to-end product architecture across Angular/React, Node.js/Express APIs, PostgreSQL models, Auth0/OIDC permissions, AWS delivery, customer discovery, and production support.</li>
+        <li>Helped lead release-quality improvements as tracked deployment issues fell from 1.5 to 0.3 per deployment, an 80% reduction across measured release windows.</li>
+        <li>Built and supported wind-induced vibration (WIV) remote-sensor reporting, including sensor ingestion, threshold charts, automated reports, CSV streaming/export, and setup tooling.</li>
+        <li>Led design of OEE/production intelligence for stations, jobs, shifts, downtime, operators, standards, and analytics, with planned sensor-based machine-state measurement.</li>
+        <li>Set technical direction for browser-based 3D and GIS workflows spanning point clouds, 360 imagery, virtual tours, model placement, raster tiles, map markers, permissions, and Python processing.</li>
+        <li>Documented and implemented AWS cost controls; live Cost Explorer later showed monthly spend down 13.4% month over month and 15.5% versus the prior six-month average.</li>
+        <li>Led internal sales and proposal workflows integrating Apollo, HubSpot, Expandi, Dux-Soup, and grant/RFP sources, with generated drafts reviewed before use.</li>
+      </ul>
+    </article>
+    <article>
+      <div class="job-head"><h3>Avalanche Escape Rooms <span class="job-title">- Developer</span></h3><p class="dates">Jan 2017 - Jan 2019 | Full-Time</p></div>
+      <ul>
+        <li>Designed and delivered a Python/C++ microcontroller-based IoT control system for live physical operations, integrating hardware, software, interactive mechanisms, and staff-facing controls.</li>
+        <li>Built operator tooling, reset procedures, troubleshooting support, and staff training for uptime-sensitive live operations.</li>
+      </ul>
+    </article>
+  </section>
+  <section class="education">
+    <h2>Education</h2>
+    <p><strong>Bachelor's Degree in Computer Science</strong> - University of Alaska Anchorage, 2020</p>
+    <p><strong>OpenAI Academy Agents and Workflows Certificate</strong> - July 2026</p>
+  </section>
+</body>
+</html>

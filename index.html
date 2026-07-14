@@ -1,244 +1,272 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <!-- Favicon -->
-  <link rel="icon" href="https://avatars.githubusercontent.com/u/71728717?v=4" type="image/png">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jonathan Chronister | Resume</title>
-
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Custom Styles -->
+  <meta name="description" content="Jonathan Chronister is a technical founder and senior software engineer building industrial software, AI systems, spatial tools, and dependable workflows.">
+  <meta name="theme-color" content="#111519">
+  <meta property="og:title" content="Jonathan Chronister | Technical Founder and Senior Software Engineer">
+  <meta property="og:description" content="Selected systems, products, and tools across industrial SaaS, AI, spatial computing, and IoT.">
+  <meta property="og:type" content="website">
+  <title>Jonathan Chronister | Systems, Products, Tools</title>
+  <link rel="icon" href="assets/portrait.jpg">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="projects.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="hero-field.js"></script>
 </head>
+<body>
+  <a class="skip-link" href="#work">Skip to selected work</a>
 
-<body id="resume-body" class="d-grid gap-3">
-  <header class="site-header">
-    <div class="container header-content">
-      <img src="https://avatars.githubusercontent.com/u/71728717?v=4" alt="Jonathan Chronister" class="avatar">
-      <div class="header-info">
-        <h1>Jonathan Chronister</h1>
-        <p class="role">Senior Full-Stack Engineer &amp; AI-Native Technical Lead</p>
-        <p class="location">Anchorage, AK</p>
-        <p class="education"><strong>Bachelor’s Computer Science</strong>, University of Alaska Anchorage, 2020</p>
-        <ul class="contact-list">
-          <li><a href="mailto:JonnyChronister@gmail.com" class="link-underline">Email</a></li>
-          <li><a href="https://linkedin.com/in/jonathan-chronister/" target="_blank" class="link-underline">LinkedIn</a>
-          </li>
-          <li><a href="https://github.com/JonKarta/" target="_blank" class="link-underline">Kartorium GitHub</a></li>
-          <li><a href="https://github.com/Jchronister2/" target="_blank" class="link-underline">Personal GitHub</a></li>
-        </ul>
-      </div>
-      <a href="Jonathan_Chronister_Resume_2026.pdf" class="download-btn btn btn-primary" download>Download
-        Resume</a>
-      <button hidden id="download-pdf" class="download-btn btn btn-primary">Download Resume</button>
-    </div>
+  <header class="site-header" data-site-header>
+    <a class="wordmark" href="#about" aria-label="Jonathan Chronister, back to top">
+      <span class="wordmark-mark" aria-hidden="true">JC</span>
+      <span class="wordmark-copy">systems / products / tools</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="icon-action header-resume" href="Jonathan_Chronister_Resume_2026.pdf" target="_blank" rel="noreferrer" aria-label="Open resume PDF">
+      <i data-lucide="file-text" aria-hidden="true"></i>
+      <span>Resume</span>
+    </a>
   </header>
 
-  <main class="container d-grid gap-4">
-    <!-- Professional Summary -->
-    <section class="resume-section">
-      <h2 class="section-title">Professional Summary</h2>
-      <!-- B2B Asset-Visualization Product Leader Summary -->
-      <p hidden>Co-founded and led product vision and operations for a B2B asset-visualization SaaS, building
-        high-performance teams, aligning solutions to market needs, and driving consistent operational excellence.
-      </p>
+  <main>
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-node-layer" aria-label="Featured project shortcuts"></div>
 
-      <!-- Senior Full-Stack Angular & PostgreSQL Engineer Summary -->
-      <p>Senior Software Engineer and Full-Stack Developer with 5+ years building Angular applications and
-        PostgreSQL-backed web services. Proven track record delivering client-facing SaaS products, eliminating
-        bottlenecks, and building agentic software-delivery workflows that move issues from requirements through
-        implementation, testing, review, and pull requests.
-      </p>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">Anchorage, Alaska / building production software since 2017</p>
+        <h1 id="hero-title">Jonathan<br>Chronister</h1>
+        <p class="hero-lede">Technical founder and senior software engineer building dependable systems for physical operations.</p>
+        <div class="hero-actions">
+          <a class="command command-primary" href="#work">
+            <span>Explore selected work</span>
+            <i data-lucide="arrow-down" aria-hidden="true"></i>
+          </a>
+          <a class="command command-secondary" href="Jonathan_Chronister_Resume_2026.pdf" target="_blank" rel="noreferrer" aria-label="Open resume PDF in a new tab">
+            <i data-lucide="file-text" aria-hidden="true"></i>
+            <span>Open resume</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-profile">
+        <img src="assets/portrait.jpg" alt="Jonathan Chronister" width="88" height="88">
+        <div>
+          <strong>CTO and co-founder at Kartorium</strong>
+          <span>Industrial SaaS, AI, spatial systems, and IoT</span>
+        </div>
+      </div>
+
+      <a class="hero-next" href="#work" aria-label="Continue to selected work">
+        <span>Selected work</span>
+        <i data-lucide="move-down" aria-hidden="true"></i>
+      </a>
     </section>
 
-    <section hidden class="resume-section">
-      <h2 class="section-title">Core Strengths</h2>
-      <div class="grid-two">
-        <ul>
-          <li><strong>Technical Execution:</strong> Drove data-driven optimizations and architected sharded RDS
-            clusters,
-            CI/CD pipelines, and SOC II–ready AWS infrastructure.</li>
-          <li><strong>Domain Expertise:</strong> Deep geospatial & enterprise visualization solutions.</li>
-          <li><strong>Team Leadership:</strong> Scaled and mentored 20+ team members; instituted peer-review & agile
-            rituals, boosting throughput.</li>
-          <li><strong>Founder Grit:</strong> Adapted processes under pressure; stabilized releases during major pivots.
-          </li>
-        </ul>
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="section-shell">
+        <div class="section-heading work-heading">
+          <div>
+            <p class="eyebrow">Selected work / 01</p>
+            <h2 id="work-title">A gallery of systems built to be used.</h2>
+          </div>
+          <p>Each exhibit connects the problem, architecture, ownership, and evidence. Open one for the technical layer.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter selected work">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="industrial" aria-pressed="false">Industrial</button>
+          <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI and agents</button>
+          <button class="filter-button" type="button" data-filter="spatial" aria-pressed="false">Spatial and 3D</button>
+          <button class="filter-button" type="button" data-filter="devices" aria-pressed="false">Devices</button>
+          <button class="filter-button" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+        </div>
+
+        <div class="project-grid" data-project-grid aria-live="polite"></div>
       </div>
     </section>
 
-    <section class="resume-section">
-      <h2 class="section-title">Technical Skills</h2>
-
-      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-4 g-4">
-        <!-- 1. Languages & Runtimes -->
-        <div>
-          <div class="card-custom">
-            <h3 class="subsection-title">Languages &amp; Runtimes</h3>
-            <div class="d-flex flex-wrap">
-              <span class="badge-custom">TypeScript</span>
-              <span class="badge-custom">Python</span>
-              <span class="badge-custom">Node.js</span>
-              <span class="badge-custom">C++</span>
-            </div>
+    <section class="evidence-section" aria-labelledby="evidence-title">
+      <div class="section-shell evidence-shell">
+        <div class="evidence-intro">
+          <p class="eyebrow">Operating range / 02</p>
+          <h2 id="evidence-title">Founder breadth, engineering depth, team delivery.</h2>
+        </div>
+        <dl class="evidence-list">
+          <div>
+            <dt>Since 2020</dt>
+            <dd>Technical co-founder building and operating Kartorium.</dd>
           </div>
+          <div>
+            <dt>4-6 engineers</dt>
+            <dd>Peak team led while staying hands-on across product and platform work.</dd>
+          </div>
+          <div>
+            <dt>20+ mentored</dt>
+            <dd>Interns and junior engineers coached through real feature ownership.</dd>
+          </div>
+          <div>
+            <dt>94% faster</dt>
+            <dd>Measured project-load improvement on a 1,632-feature benchmark.</dd>
+          </div>
+          <div>
+            <dt>80% fewer</dt>
+            <dd>Tracked deployment issues, from 1.5 to 0.3 per deployment.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="resume-section" id="resume" aria-labelledby="resume-title">
+      <div class="section-shell">
+        <div class="section-heading resume-heading">
+          <div>
+            <p class="eyebrow">Resume / 03</p>
+            <h2 id="resume-title">One career, several systems.</h2>
+          </div>
+          <a class="command command-dark" href="Jonathan_Chronister_Resume_2026.pdf" target="_blank" rel="noreferrer" aria-label="Open resume PDF">
+            <i data-lucide="file-down" aria-hidden="true"></i>
+            <span>Open resume PDF</span>
+          </a>
         </div>
 
-        <!-- 2. Frameworks & Libraries -->
-        <div>
-          <div class="card-custom">
-            <h3 class="subsection-title">Frameworks &amp; Libraries</h3>
-            <div class="d-flex flex-wrap">
-              <span class="badge-custom">Angular</span>
-              <span class="badge-custom">Express</span>
-              <span class="badge-custom">Three.js</span>
-              <span class="badge-custom">Playwright</span>
-            </div>
+        <div class="resume-layout">
+          <div class="timeline" aria-label="Professional timeline">
+            <article class="timeline-entry">
+              <div class="timeline-date">2020 - present</div>
+              <div>
+                <p class="timeline-kicker">Kartorium</p>
+                <h3>CTO and Co-Founder</h3>
+                <p>Technical direction, team leadership, product architecture, customer delivery, and hands-on engineering across industrial SaaS, AI, spatial systems, and cloud operations.</p>
+              </div>
+            </article>
+            <article class="timeline-entry">
+              <div class="timeline-date">2017 - 2019</div>
+              <div>
+                <p class="timeline-kicker">Avalanche Escape Rooms</p>
+                <h3>Developer, full-time</h3>
+                <p>Designed and delivered a Python/C++ microcontroller-based IoT control system for live physical operations.</p>
+              </div>
+            </article>
+            <article class="timeline-entry">
+              <div class="timeline-date">2020</div>
+              <div>
+                <p class="timeline-kicker">University of Alaska Anchorage</p>
+                <h3>Bachelor's Degree in Computer Science</h3>
+                <p>Computer science foundation with capstone exposure to .NET application development.</p>
+              </div>
+            </article>
+            <article class="timeline-entry">
+              <div class="timeline-date">2026</div>
+              <div>
+                <p class="timeline-kicker">OpenAI Academy</p>
+                <h3>Agents and Workflows Certificate</h3>
+                <p>Formalized practical agent-platform work with current workflow and orchestration foundations.</p>
+              </div>
+            </article>
           </div>
-        </div>
 
-        <!-- 3. Infrastructure & Data -->
-        <div>
-          <div class="card-custom">
-            <h3 class="subsection-title">Infrastructure &amp; Data</h3>
-            <div class="d-flex flex-wrap">
-              <span class="badge-custom">PostgreSQL</span>
-              <span class="badge-custom">Docker</span>
-              <span class="badge-custom">AWS</span>
-              <span class="badge-custom">CI/CD</span>
+          <div class="capability-index" aria-label="Capability index">
+            <div class="capability-group">
+              <h3>Product and backend</h3>
+              <p>TypeScript, JavaScript, Node.js, Express, Python, REST APIs, Angular, React</p>
             </div>
-          </div>
-        </div>
-
-        <!-- 4. Developer Tools & AI -->
-        <div>
-          <div class="card-custom">
-            <h3 class="subsection-title">Developer Tools &amp; AI</h3>
-            <div class="d-flex flex-wrap">
-              <span class="badge-custom">Git &amp; GitHub</span>
-              <span class="badge-custom">Claude Code</span>
-              <span class="badge-custom">Codex</span>
-              <span class="badge-custom">Agentic SDLC</span>
-              <span class="badge-custom">Repo Guardrails</span>
-              <span class="badge-custom">Parallel Worktrees</span>
+            <div class="capability-group">
+              <h3>Data and cloud</h3>
+              <p>PostgreSQL, pgvector, SQL, AWS, Lambda, Batch, RDS, S3, Docker, CI/CD</p>
+            </div>
+            <div class="capability-group">
+              <h3>Physical and spatial</h3>
+              <p>Industrial IoT, OEE, remote-sensor reporting, Three.js, Mapbox GL, point clouds, GIS</p>
+            </div>
+            <div class="capability-group">
+              <h3>Delivery and leadership</h3>
+              <p>Architecture, mentoring, code review, customer discovery, release quality, production support</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Professional Experience -->
-    <section class="resume-section">
-      <h2 class="section-title">Professional Experience</h2>
-      <div class="d-grid gap-3">
-        <article class="job-card">
-          <h3 class="job-header">
-            <span class="company">Kartorium</span>
-            <span class="dates">Sept 2020 – Present</span>
-          </h3>
-          <ul>
-            <li><strong>Performance &amp; Scalability:</strong> Improved page load times by 95% through indexing,
-              payload
-              tuning, and cleanup.</li>
-            <li><strong>Quality &amp; Velocity:</strong> Reduced major issues per release from 1.5 to 0.3 while
-              increasing
-              sprint frequency.</li>
-            <li><strong>Domain Features:</strong> Designed Raster Tiles Set Layers and Virtual Tours—integral to client
-              contracts.</li>
-            <li><strong>Team Building:</strong> Mentored 20+ team members; launched peer-review framework—boosting PR
-              merges by 40%.</li>
-            <li><strong>Infrastructure &amp; Compliance:</strong> Architected and executed a SOC II–compliant AWS
-              migration—including sharded RDS clusters and private-subnet EC2—in one month.</li>
-            <li><strong>Cost Optimization:</strong> Reversed an 8.4% Q4 AWS spend increase into a 15.3% reduction by
-              April
-              2025 through resource-use reviews and optimizations.</li>
-            <li><strong>Agentic Delivery:</strong> Built AI-native development workflows with coding agents, custom
-              skills, hooks, and repository guardrails to turn issues and feature requests into tested, reviewed pull
-              requests.</li>
-          </ul>
-        </article>
-
-        <article class="job-card">
-          <h3 class="job-header">
-            <span class="company">Independent SaaS Consulting</span>
-            <span class="dates">Jul 2025 - Oct 2025</span>
-          </h3>
-          <ul>
-            <li>Led product and engineering consulting for an environmental data SaaS client, translating new
-              requirements into scoped features and product solutions.</li>
-            <li>Coordinated team tasking, client check-ins, delivery planning, and implementation review across an
-              active feature roadmap.</li>
-            <li>Built and refined client-facing product features while balancing technical delivery with stakeholder
-              meetings and feedback cycles.</li>
-          </ul>
-        </article>
-
-        <article class="job-card">
-          <h3 class="job-header">
-            <span class="company">Avalanche</span>
-            <span class="dates">Jan 2017 – Jan 2019</span>
-          </h3>
-          <ul hidden>
-            <li>Built a custom escape room system from scratch (Python, C++, microcontrollers), directly boosting
-              bookings
-              and revenue capacity.</li>
-            <li>Led staff training and community events, encouraging creative problem-solving and iteration.</li>
-          </ul>
-
-          <!-- As Consulting -->
-          <ul>
-            <li>Consulted with venue leadership to design and deliver a custom escape room control system (Python, C++,
-              microcontrollers), increasing capacity and driving revenue growth.</li>
-            <li>Gathered functional requirements, iterated on interactive features, and delivered under tight
-              operational constraints.</li>
-            <li>Led training and community engagement efforts to improve user experience and maintain system
-              reliability.</li>
-          </ul>
-        </article>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-shell">
+        <div>
+          <p class="eyebrow">Contact / 04</p>
+          <h2 id="contact-title">Let's talk about the system behind the screen.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:JonnyChronister@gmail.com" aria-label="Email Jonny">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <span>JonnyChronister@gmail.com</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/jonathan-chronister" target="_blank" rel="noreferrer">
+            <i data-lucide="linkedin" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a class="contact-link" href="https://github.com/Jchronister2" target="_blank" rel="noreferrer">
+            <i data-lucide="github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+        </div>
       </div>
-    </section>
-
-    <!-- Education -->
-    <section hidden class="resume-section">
-      <h2 class="section-title">Education</h2>
-      <p><strong>Bachelor’s Computer Science</strong>, University of Alaska Anchorage, 2020</p>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <p>&copy; 2026 Jonathan Chronister</p>
+    <span>Jonathan Chronister / Anchorage, Alaska</span>
+    <span>Built as a static, accessible GitHub Pages site.</span>
+    <span>&copy; <span data-year></span></span>
   </footer>
 
-  <!-- Bootstrap Bundle JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- 1) html2pdf bundle (must come before your own code) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
-
-  <!-- 2) Your custom “download” handler -->
-  <script>
-    document.getElementById('download-pdf').addEventListener('click', () => {
-      // pick the element you want to convert—here we’ll do the <main> only
-      const resumeEl = document.getElementById('resume-body');
-
-      // html2pdf options
-      const opt = {
-        margin: [0, 0, 0, 0],
-        filename: 'Jonathan_Chronister_Resume.pdf',
-        image: { type: 'jpeg', quality: 1 },
-        html2canvas: { scale: 1 },
-        jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
-      };
-
-      // kick off generation & download
-      html2pdf().set({
-        html2canvas: { scale: 2, useCORS: true },
-      }).from(resumeEl).save();
-    });
-  </script>
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <p class="eyebrow" data-dialog-eyebrow></p>
+          <h2 id="dialog-title" data-dialog-title></h2>
+        </div>
+        <button class="icon-button" type="button" data-dialog-close aria-label="Close project details">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </header>
+      <div class="dialog-body">
+        <p class="dialog-summary" data-dialog-summary></p>
+        <dl class="dialog-details">
+          <div>
+            <dt>Challenge</dt>
+            <dd data-dialog-challenge></dd>
+          </div>
+          <div>
+            <dt>Architecture</dt>
+            <dd data-dialog-architecture></dd>
+          </div>
+          <div>
+            <dt>Ownership</dt>
+            <dd data-dialog-ownership></dd>
+          </div>
+          <div>
+            <dt>Evidence boundary</dt>
+            <dd data-dialog-evidence></dd>
+          </div>
+        </dl>
+        <div class="dialog-footer">
+          <div class="technology-list" data-dialog-technology></div>
+          <a class="command command-dark dialog-link" data-dialog-link target="_blank" rel="noreferrer">
+            <span data-dialog-link-label></span>
+            <i data-lucide="external-link" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
 </body>
-
 </html>
