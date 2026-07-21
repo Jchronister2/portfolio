@@ -65,6 +65,18 @@ test('projects without approved media keep the generated-art fallback', async ({
   expect(imageState.complete && imageState.width > 0).toBe(true);
 });
 
+test('Flashcards case study shows the synthetic redesign captures', async ({ page }) => {
+  await page.getByRole('button', { name: 'View Flashcards details' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Flashcards' });
+  const image = dialog.locator('[data-dialog-media-image]');
+
+  await expect(dialog.locator('[data-dialog-gallery]')).toBeVisible();
+  await expect(image).toHaveAttribute('src', 'assets/case-studies/flashcards-study-redesign.png');
+  await dialog.getByRole('button', { name: 'Next media' }).click();
+  await expect(image).toHaveAttribute('src', 'assets/case-studies/flashcards-deck-manager-redesign.png');
+  await expect(dialog.locator('[data-dialog-media-caption]')).toContainText('synthetic preview data');
+});
+
 test('resume PDF and contact links are present', async ({ page }) => {
   const resumeLinks = page.getByRole('link', { name: /Open resume/i });
   await expect(resumeLinks).toHaveCount(3);

@@ -191,15 +191,32 @@ window.PORTFOLIO_PROJECTS = [
     shortTitle: 'Flashcards',
     categories: ['tools'],
     visual: 'flashcards',
+    media: 'assets/case-studies/flashcards-study-redesign.png',
+    gallery: [
+      {
+        src: 'assets/case-studies/flashcards-study-redesign.png',
+        alt: 'Flashcards redesign study workspace with a Japanese prompt, answer controls, mastery progress, study streak, and upcoming cards.',
+        caption: 'The redesigned study workspace combines free response, reveal and rating controls, progress, mastery, activity, and upcoming-card context. Captured with synthetic preview data.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/flashcards-deck-manager-redesign.png',
+        alt: 'Flashcards redesign deck manager with deck navigation, card search, study history, tags, and create, edit, and delete controls.',
+        caption: 'The redesigned deck manager supports searching, sorting, tags, study history, and direct card creation and maintenance. Captured with synthetic preview data.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Study application',
-    summary: 'An Angular study app that keeps decks in a Google Sheet owned by the signed-in user.',
-    role: 'Browser application design, Google API integration, study workflows, and modernization',
-    outcome: 'Provides deck management, free-response practice, tags, answer history, and per-card performance without a project-operated backend.',
-    technology: ['Angular 20', 'TypeScript', 'Google Sheets API', 'OAuth 2.0'],
+    summary: 'An Angular study app with user-owned Google Sheets storage, free-response practice, rated review, and searchable deck management.',
+    role: 'Browser application design, Google API integration, study workflows, deck management, and interface modernization',
+    outcome: 'Combines card creation and maintenance with free-response study, tags, answer history, mastery signals, and per-card performance without a project-operated backend.',
+    technology: ['Angular', 'TypeScript', 'Google Sheets API', 'OAuth 2.0'],
     challenge: 'Keep a useful study workflow portable and user-owned while avoiding a custom backend and committed deployment credentials.',
     architecture: 'Angular components call Google Drive and Sheets APIs directly with a user-granted OAuth token. Each deck maps to a worksheet and each card stores prompt, answer, and study history.',
-    ownership: 'Built the deck and study experiences, Google Sheets persistence, OAuth flow, responsive controls, headless tests, and Angular 20 migration.',
-    evidence: 'Each deployment supplies its own Google OAuth client ID. Tokens remain in that browser profile, and the public repository contains no API key or deployment credential.',
+    ownership: 'Built the deck and study experiences, Google Sheets persistence, OAuth flow, search and sorting, card maintenance, responsive controls, public-demo safeguards, and the current interface redesign.',
+    evidence: 'Gallery captures use the redesign branch\'s built-in synthetic localhost preview data. Private decks and tokens are not exposed, and the redesign is not represented as deployed until it is reconciled with the hardened public main branch.',
     link: 'https://github.com/Jchronister2/Flashcards',
     linkLabel: 'View source on GitHub'
   },

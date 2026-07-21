@@ -34,8 +34,10 @@ test('approved gallery media meets the public case-study contract', async () => 
     'sanitized-diagram'
   ]);
   const galleries = projects.filter((project) => project.gallery?.length);
+  const flashcards = projects.find((project) => project.id === 'flashcards');
 
-  assert.ok(galleries.length >= 3, 'Expected at least three projects with approved gallery media');
+  assert.ok(galleries.length >= 4, 'Expected at least four projects with approved gallery media');
+  assert.equal(flashcards?.gallery?.length, 2, 'Expected two Flashcards redesign captures');
 
   for (const project of galleries) {
     for (const item of project.gallery) {
