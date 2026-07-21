@@ -5,7 +5,7 @@
   "description": "Static portfolio gallery and public resume for Jonathan Chronister",
   "scripts": {
     "serve": "http-server . -a 127.0.0.1 -p 4173 -c-1",
-    "test:structure": "node --test tests/site-structure.test.mjs",
+    "test:structure": "node --test tests/site-structure.test.mjs tests/public-content.test.mjs",
     "test:browser": "playwright test",
     "test": "npm run test:structure && npm run test:browser"
   },

@@ -6,6 +6,29 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['industrial'],
     visual: 'production',
     media: 'assets/kartorium-production.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-production.png',
+        alt: 'Kartorium Production Intelligence public product page describing OEE and production analytics.',
+        caption: 'Public product framing for OEE, batch analytics, quality, cycle time, and throughput.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/production-oee-analytics-redacted.png',
+        alt: 'Redacted OEE Analytics interface with yield, job throughput, cycle time, and scrap Pareto charts.',
+        caption: 'The application turns station and job events into configurable yield, throughput, cycle-time, and scrap views. Customer and account identifiers were replaced in this public derivative.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/production-process-flow-redacted.png',
+        alt: 'Redacted process flow interface showing connected production stations, running jobs, pending work, and station metrics.',
+        caption: 'A live process view connects production stages, work state, station metrics, and operator actions. Customer and account identifiers were replaced in this public derivative.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Industrial SaaS',
     summary: 'Operational software for stations, jobs, shifts, downtime, operators, standards, and analysis.',
     role: 'Technical co-founder, product architecture, team leadership, and hands-on delivery',
@@ -25,6 +48,15 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['industrial', 'spatial'],
     visual: 'spatial',
     media: 'assets/kartorium-visual-twin.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-visual-twin.png',
+        alt: 'Kartorium Visual Twin public product page showing an industrial facility represented in 3D.',
+        caption: 'Public product framing for browser-based facility navigation and spatial context.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Spatial systems',
     summary: 'Browser-ready 3D, GIS, and reality-capture workflows that connect physical places to operational information.',
     role: 'Product architecture, full-stack engineering, processing workflows, and customer delivery',
@@ -44,6 +76,15 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['ai', 'industrial'],
     visual: 'search',
     media: 'assets/kartorium-ai-search.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-ai-search.png',
+        alt: 'Kartorium AI Search public product page describing semantic search for industrial files.',
+        caption: 'Public product framing for finding operational information across documents and shared files.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Production AI',
     summary: 'Semantic file search for industrial teams, from document processing through customer-facing retrieval.',
     role: 'Roadmap ownership, backend architecture, production Python, retrieval, and product integration',
@@ -150,15 +191,32 @@ window.PORTFOLIO_PROJECTS = [
     shortTitle: 'Flashcards',
     categories: ['tools'],
     visual: 'flashcards',
+    media: 'assets/case-studies/flashcards-study-redesign.png',
+    gallery: [
+      {
+        src: 'assets/case-studies/flashcards-study-redesign.png',
+        alt: 'Flashcards redesign study workspace with a Japanese prompt, answer controls, mastery progress, study streak, and upcoming cards.',
+        caption: 'The redesigned study workspace combines free response, reveal and rating controls, progress, mastery, activity, and upcoming-card context. Captured with synthetic preview data.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/flashcards-deck-manager-redesign.png',
+        alt: 'Flashcards redesign deck manager with deck navigation, card search, study history, tags, and create, edit, and delete controls.',
+        caption: 'The redesigned deck manager supports searching, sorting, tags, study history, and direct card creation and maintenance. Captured with synthetic preview data.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Study application',
-    summary: 'An Angular study app that keeps decks in a Google Sheet owned by the signed-in user.',
-    role: 'Browser application design, Google API integration, study workflows, and modernization',
-    outcome: 'Provides deck management, free-response practice, tags, answer history, and per-card performance without a project-operated backend.',
-    technology: ['Angular 20', 'TypeScript', 'Google Sheets API', 'OAuth 2.0'],
+    summary: 'An Angular study app with user-owned Google Sheets storage, free-response practice, rated review, and searchable deck management.',
+    role: 'Browser application design, Google API integration, study workflows, deck management, and interface modernization',
+    outcome: 'Combines card creation and maintenance with free-response study, tags, answer history, mastery signals, and per-card performance without a project-operated backend.',
+    technology: ['Angular', 'TypeScript', 'Google Sheets API', 'OAuth 2.0'],
     challenge: 'Keep a useful study workflow portable and user-owned while avoiding a custom backend and committed deployment credentials.',
     architecture: 'Angular components call Google Drive and Sheets APIs directly with a user-granted OAuth token. Each deck maps to a worksheet and each card stores prompt, answer, and study history.',
-    ownership: 'Built the deck and study experiences, Google Sheets persistence, OAuth flow, responsive controls, headless tests, and Angular 20 migration.',
-    evidence: 'Each deployment supplies its own Google OAuth client ID. Tokens remain in that browser profile, and the public repository contains no API key or deployment credential.',
+    ownership: 'Built the deck and study experiences, Google Sheets persistence, OAuth flow, search and sorting, card maintenance, responsive controls, public-demo safeguards, and the current interface redesign.',
+    evidence: 'Gallery captures use the redesign branch\'s built-in synthetic localhost preview data. Private decks and tokens are not exposed, and the redesign is not represented as deployed until it is reconciled with the hardened public main branch.',
     link: 'https://github.com/Jchronister2/Flashcards',
     linkLabel: 'View source on GitHub'
   },

@@ -825,7 +825,7 @@ a:focus-visible {
 }
 
 .project-dialog {
-  width: min(920px, calc(100% - 32px));
+  width: min(1100px, calc(100% - 32px));
   max-height: calc(100vh - 32px);
   padding: 0;
   overflow: auto;
@@ -876,6 +876,100 @@ a:focus-visible {
 
 .dialog-body {
   padding: 28px;
+}
+
+.dialog-gallery {
+  margin: 0 0 30px;
+}
+
+.dialog-gallery[hidden] {
+  display: none;
+}
+
+.dialog-media-stage {
+  position: relative;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  place-items: center;
+  overflow: hidden;
+  background: #111519;
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius);
+}
+
+.dialog-media-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dialog-media-stage .icon-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(17, 21, 25, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.dialog-media-previous {
+  left: 12px;
+}
+
+.dialog-media-next {
+  right: 12px;
+}
+
+.dialog-media-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.dialog-media-meta p {
+  margin: 0;
+  color: #47514e;
+  font-size: 13px;
+}
+
+.dialog-media-meta span {
+  flex: 0 0 auto;
+  color: #68716e;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.dialog-media-thumbnails {
+  display: flex;
+  gap: 8px;
+  padding-top: 10px;
+  overflow-x: auto;
+}
+
+.dialog-media-thumbnail {
+  flex: 0 0 auto;
+  width: 112px;
+  height: 68px;
+  padding: 3px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dialog-media-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dialog-media-thumbnail.is-active {
+  border-color: var(--teal);
+  box-shadow: inset 0 0 0 1px var(--teal);
 }
 
 .dialog-summary {
