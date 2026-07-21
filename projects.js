@@ -6,6 +6,29 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['industrial'],
     visual: 'production',
     media: 'assets/kartorium-production.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-production.png',
+        alt: 'Kartorium Production Intelligence public product page describing OEE and production analytics.',
+        caption: 'Public product framing for OEE, batch analytics, quality, cycle time, and throughput.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/production-oee-analytics-redacted.png',
+        alt: 'Redacted OEE Analytics interface with yield, job throughput, cycle time, and scrap Pareto charts.',
+        caption: 'The application turns station and job events into configurable yield, throughput, cycle-time, and scrap views. Customer and account identifiers were replaced in this public derivative.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      },
+      {
+        src: 'assets/case-studies/production-process-flow-redacted.png',
+        alt: 'Redacted process flow interface showing connected production stations, running jobs, pending work, and station metrics.',
+        caption: 'A live process view connects production stages, work state, station metrics, and operator actions. Customer and account identifiers were replaced in this public derivative.',
+        sourceClass: 'synthetic-demo',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Industrial SaaS',
     summary: 'Operational software for stations, jobs, shifts, downtime, operators, standards, and analysis.',
     role: 'Technical co-founder, product architecture, team leadership, and hands-on delivery',
@@ -25,6 +48,15 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['industrial', 'spatial'],
     visual: 'spatial',
     media: 'assets/kartorium-visual-twin.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-visual-twin.png',
+        alt: 'Kartorium Visual Twin public product page showing an industrial facility represented in 3D.',
+        caption: 'Public product framing for browser-based facility navigation and spatial context.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Spatial systems',
     summary: 'Browser-ready 3D, GIS, and reality-capture workflows that connect physical places to operational information.',
     role: 'Product architecture, full-stack engineering, processing workflows, and customer delivery',
@@ -44,6 +76,15 @@ window.PORTFOLIO_PROJECTS = [
     categories: ['ai', 'industrial'],
     visual: 'search',
     media: 'assets/kartorium-ai-search.png',
+    gallery: [
+      {
+        src: 'assets/kartorium-ai-search.png',
+        alt: 'Kartorium AI Search public product page describing semantic search for industrial files.',
+        caption: 'Public product framing for finding operational information across documents and shared files.',
+        sourceClass: 'company-public-page',
+        publicStatus: 'approved'
+      }
+    ],
     eyebrow: 'Production AI',
     summary: 'Semantic file search for industrial teams, from document processing through customer-facing retrieval.',
     role: 'Roadmap ownership, backend architecture, production Python, retrieval, and product integration',

@@ -14,7 +14,16 @@
   const grid = document.querySelector('[data-project-grid]');
   const dialog = document.querySelector('#project-dialog');
   const closeButton = dialog.querySelector('[data-dialog-close]');
+  const gallery = dialog.querySelector('[data-dialog-gallery]');
+  const mediaImage = dialog.querySelector('[data-dialog-media-image]');
+  const mediaCaption = dialog.querySelector('[data-dialog-media-caption]');
+  const mediaCount = dialog.querySelector('[data-dialog-media-count]');
+  const mediaThumbnails = dialog.querySelector('[data-dialog-media-thumbnails]');
+  const previousMediaButton = dialog.querySelector('[data-dialog-media-previous]');
+  const nextMediaButton = dialog.querySelector('[data-dialog-media-next]');
   let focusReturn = null;
+  let activeGallery = [];
+  let activeMediaIndex = 0;
 
   function icon(name) {
     return `<i data-lucide="${name}" aria-hidden="true"></i>`;
@@ -117,6 +126,50 @@
     dialog.querySelector(selector).textContent = value;
   }
 
+  function selectProjectMedia(index) {
+    if (!activeGallery.length) return;
+
+    activeMediaIndex = (index + activeGallery.length) % activeGallery.length;
+    const item = activeGallery[activeMediaIndex];
+    mediaImage.src = item.src;
+    mediaImage.alt = item.alt;
+    mediaCaption.textContent = item.caption;
+    mediaCount.textContent = `${activeMediaIndex + 1} / ${activeGallery.length}`;
+
+    mediaThumbnails.querySelectorAll('[data-dialog-media-thumbnail]').forEach((button, buttonIndex) => {
+      const selected = buttonIndex === activeMediaIndex;
+      button.setAttribute('aria-current', selected ? 'true' : 'false');
+      button.classList.toggle('is-active', selected);
+    });
+
+    const hasMultipleItems = activeGallery.length > 1;
+    previousMediaButton.hidden = !hasMultipleItems;
+    nextMediaButton.hidden = !hasMultipleItems;
+  }
+
+  function renderProjectGallery(project) {
+    activeGallery = Array.isArray(project.gallery)
+      ? project.gallery.filter((item) => item.publicStatus === 'approved')
+      : [];
+    activeMediaIndex = 0;
+
+    if (!activeGallery.length) {
+      gallery.hidden = true;
+      mediaImage.alt = '';
+      mediaCaption.textContent = '';
+      mediaCount.textContent = '';
+      mediaThumbnails.innerHTML = '';
+      return;
+    }
+
+    gallery.hidden = false;
+    mediaThumbnails.innerHTML = activeGallery.map((item, index) => `
+      <button class="dialog-media-thumbnail" type="button" data-dialog-media-thumbnail="${index}" aria-label="Show media ${index + 1}: ${item.alt}">
+        <img src="${item.src}" alt="" width="120" height="72">
+      </button>`).join('');
+    selectProjectMedia(0);
+  }
+
   function openProject(projectId, trigger = document.activeElement) {
     const project = projects.find((item) => item.id === projectId);
     if (!project) return;
@@ -129,6 +182,7 @@
     setDialogField('[data-dialog-architecture]', project.architecture);
     setDialogField('[data-dialog-ownership]', project.ownership);
     setDialogField('[data-dialog-evidence]', project.evidence);
+    renderProjectGallery(project);
 
     const technology = dialog.querySelector('[data-dialog-technology]');
     technology.innerHTML = project.technology.map((item) => `<span>${item}</span>`).join('');
@@ -177,6 +231,23 @@
   });
 
   closeButton.addEventListener('click', () => dialog.close());
+  previousMediaButton.addEventListener('click', () => selectProjectMedia(activeMediaIndex - 1));
+  nextMediaButton.addEventListener('click', () => selectProjectMedia(activeMediaIndex + 1));
+  mediaThumbnails.addEventListener('click', (event) => {
+    const trigger = event.target.closest('[data-dialog-media-thumbnail]');
+    if (trigger) selectProjectMedia(Number(trigger.dataset.dialogMediaThumbnail));
+  });
+  dialog.addEventListener('keydown', (event) => {
+    if (activeGallery.length < 2) return;
+    if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      selectProjectMedia(activeMediaIndex - 1);
+    }
+    if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      selectProjectMedia(activeMediaIndex + 1);
+    }
+  });
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
   });

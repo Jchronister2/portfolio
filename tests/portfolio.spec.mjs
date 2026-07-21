@@ -35,6 +35,36 @@ test('project details open as an accessible dialog and restore focus', async ({ 
   await expect(openButton).toBeFocused();
 });
 
+test('project case study exposes approved media with keyboard and button navigation', async ({ page }) => {
+  await page.getByRole('button', { name: 'View Production Intelligence details' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Production Intelligence' });
+  const image = dialog.locator('[data-dialog-media-image]');
+
+  await expect(dialog.locator('[data-dialog-gallery]')).toBeVisible();
+  await expect(image).toHaveAttribute('src', 'assets/kartorium-production.png');
+  await expect(image).toHaveAttribute('alt', /Production Intelligence/i);
+
+  await dialog.getByRole('button', { name: 'Next media' }).click();
+  await expect(image).toHaveAttribute('src', 'assets/case-studies/production-oee-analytics-redacted.png');
+
+  await page.keyboard.press('ArrowRight');
+  await expect(image).toHaveAttribute('src', 'assets/case-studies/production-process-flow-redacted.png');
+
+  await page.keyboard.press('ArrowLeft');
+  await expect(image).toHaveAttribute('src', 'assets/case-studies/production-oee-analytics-redacted.png');
+});
+
+test('projects without approved media keep the generated-art fallback', async ({ page }) => {
+  await page.getByRole('button', { name: 'View Avalanche IoT Control System details' }).click();
+  const dialog = page.getByRole('dialog', { name: 'Avalanche IoT Control System' });
+  await expect(dialog.locator('[data-dialog-gallery]')).toBeHidden();
+  const imageState = await dialog.locator('[data-dialog-media-image]').evaluate((image) => ({
+    complete: image.complete,
+    width: image.naturalWidth
+  }));
+  expect(imageState.complete && imageState.width > 0).toBe(true);
+});
+
 test('resume PDF and contact links are present', async ({ page }) => {
   const resumeLinks = page.getByRole('link', { name: /Open resume/i });
   await expect(resumeLinks).toHaveCount(3);

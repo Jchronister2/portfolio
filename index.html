@@ -239,6 +239,22 @@
         </button>
       </header>
       <div class="dialog-body">
+        <section class="dialog-gallery" data-dialog-gallery aria-label="Project media" hidden>
+          <div class="dialog-media-stage">
+            <img data-dialog-media-image src="assets/kartorium-production.png" alt="" width="1600" height="900">
+            <button class="icon-button dialog-media-previous" type="button" data-dialog-media-previous aria-label="Previous media">
+              <i data-lucide="chevron-left" aria-hidden="true"></i>
+            </button>
+            <button class="icon-button dialog-media-next" type="button" data-dialog-media-next aria-label="Next media">
+              <i data-lucide="chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="dialog-media-meta">
+            <p data-dialog-media-caption></p>
+            <span data-dialog-media-count aria-live="polite"></span>
+          </div>
+          <div class="dialog-media-thumbnails" data-dialog-media-thumbnails aria-label="Choose project media"></div>
+        </section>
         <p class="dialog-summary" data-dialog-summary></p>
         <dl class="dialog-details">
           <div>
